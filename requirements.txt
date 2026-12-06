@@ -7,3 +7,4 @@ pytesseract==0.3.13
 aiohttp
 curl_cffi
 numpy
+pymongo
