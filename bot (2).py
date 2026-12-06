@@ -61,7 +61,7 @@ from telegram.ext import (
 # ==========================================
 # CONFIG
 # ==========================================
-TOKEN = ""
+TOKEN = "9009067374:AAF1OMbzO33tVaZE-lX1RDPOsE6reFCicGk"
 SESSION_TIMEOUT = 600
 ADMIN_IDS = [7998643430]  # YOUR_ADMIN_IDS_HERE
 FORWARD_GROUP_ID = -1006091116828
