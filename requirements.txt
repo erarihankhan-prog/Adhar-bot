@@ -4,3 +4,4 @@ python-dotenv==1.0.1
 pikepdf>=9.9,<11
 Pillow==11.3.0
 pytesseract==0.3.13
+aiohttp
